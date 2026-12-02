@@ -1,4 +1,9 @@
 {
+  "functions": {
+    "api/meadow/*.js": {
+      "maxDuration": 60
+    }
+  },
   "headers": [
     {
       "source": "/.well-known/apple-app-site-association",
